@@ -1,0 +1,26 @@
+schema_version: 1
+
+categories:
+  development: 开发、测试、代码审查和架构
+  infrastructure: 操作系统、容器、部署、云平台和运维
+  data: 数据处理、分析、报表和数据库
+  productivity: 办公、知识管理和自动化
+  creative: 设计、图像、音视频和内容生产
+  security: 安全检查、加固和事件响应
+  meta: Skill 创建、验证、分发和维护
+
+skills:
+  - name: deploying-dify-on-windows
+    display_name: Windows 上部署 Dify
+    category: infrastructure
+    platform: windows
+    path: skills/infrastructure/windows/deploying-dify-on-windows
+    status: stable
+    language: zh-CN
+    tags:
+      - windows-11
+      - wsl-2
+      - docker-desktop
+      - docker-compose
+      - dify
+      - deployment

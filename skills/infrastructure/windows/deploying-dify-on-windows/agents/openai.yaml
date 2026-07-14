@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows 上部署 Dify"
+  short_description: "在 Windows 新环境中用 Docker Compose 部署 Dify"
+  default_prompt: "使用 $deploying-dify-on-windows 在 Windows 新环境中把 Dify 安装到我指定的路径并完成启动验收。"
