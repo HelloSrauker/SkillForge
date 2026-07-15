@@ -24,3 +24,18 @@ skills:
       - docker-compose
       - dify
       - deployment
+
+  - name: clash-verge-codex-failover
+    display_name: Clash Verge Codex 故障转移
+    category: infrastructure
+    platform: windows
+    path: skills/infrastructure/windows/clash-verge-codex-failover
+    status: stable
+    language: zh-CN
+    tags:
+      - windows
+      - clash-verge
+      - mihomo
+      - codex
+      - proxy
+      - failover

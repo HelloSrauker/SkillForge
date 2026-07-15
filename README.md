@@ -7,6 +7,7 @@ SkillForge 是一个按领域和平台组织的 Codex Skill 仓库，用于沉�
 | 一级分类 | 平台 | Skill | 用途 |
 |---|---|---|---|
 | Infrastructure | Windows | [deploying-dify-on-windows](skills/infrastructure/windows/deploying-dify-on-windows/SKILL.md) | 在 Windows 11 新环境中安装 WSL、Docker Desktop，并使用 Docker Compose 部署和验收 Dify |
+| Infrastructure | Windows | [clash-verge-codex-failover](skills/infrastructure/windows/clash-verge-codex-failover/SKILL.md) | 为 Clash Verge 配置并验证面向 Codex 的 20 秒内自动故障转移 |
 
 机器可读目录见 [catalog.yaml](catalog.yaml)。
 
